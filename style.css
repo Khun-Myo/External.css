@@ -1,0 +1,117 @@
+
+
+body {
+    background-color: #fcfafa;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    width: 85%;
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border: 1px solid #999999;
+}
+
+header {
+    background-color: #000000;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: #8b0000;
+    font-family: "Times New Roman", Times, serif;
+    margin: 0;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.navbar {
+  background-color: #dcdcdc;
+  border-top: 2px dotted #8b0000;
+  border-bottom: 2px dotted #8b0000;
+  text-align: center;
+  padding: 12px 0;
+  font-family: Arial, sans-serif;
+}
+
+.home-link {
+  color: #1a237e;          /* Dark blue */
+  text-decoration: none;   /* Removes underline */
+}
+
+.source-link {
+  color: #f35353;               /* Dark purple */
+  text-decoration: underline;   /* Keeps underline */
+}
+
+.dot {
+  color: #8b0000;
+  margin: 0 8px;
+}
+.nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav ul li {
+    display: inline;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 16px;
+    color: #000000;
+}
+
+.nav ul li a {
+    color: #000000;
+    text-decoration: underline;
+}
+
+.nav ul li a:hover {
+    color: #8b0000;
+}
+
+
+main {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 20px 30px 60px 30px;
+}
+
+main h2 {
+    color: #8b0000;
+    font-family: "Times New Roman", Times, serif;
+    text-align: center;
+    margin-top: 0;
+    font-size: 22px;
+}
+
+main p {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+main ol {
+    font-size: 14px;
+    line-height: 1.6;
+    padding-left: 35px;
+}
+
+/* Bottom gray footer bar */
+footer {
+    background-color: #808080;
+    color: #000000;
+    padding: 8px 15px;
+    font-size: 12px;
+}
+
+footer p {
+    margin: 0;
+}
+        
+
+
+
